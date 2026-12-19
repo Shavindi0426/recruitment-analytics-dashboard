@@ -1,0 +1,10 @@
+question,test,statistic,p_value
+"salary_mid by work_pattern (jobs, n=70)",Kruskal-Wallis,3.496,0.1741
+"salary_mid by employment_type (jobs, n=70)",Kruskal-Wallis,0.745,0.6889
+source vs outcome (n=392),Chi-square / Cramer's V,8.456,0.2066
+source vs outcome,Cramer's V,0.104,
+interview score vs panel_size (n=221),Spearman r,-0.143,0.0336
+interview score vs years_experience (n=221),Spearman r,-0.08,0.2376
+interview score by format,Kruskal-Wallis,0.028,0.9863
+"days_posted_to_applied vs furthest stage, all applications (n=392)",Spearman r,0.031,0.5434
+"days_posted_to_applied vs furthest stage, with stage record (n=185)",Spearman r,0.045,0.5471

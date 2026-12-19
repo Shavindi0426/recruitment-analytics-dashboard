@@ -1,0 +1,13 @@
+column,nunique,top_value,top_count,top_share_pct
+source,4,job_board,240,61.22
+company_id,20,1,90,22.96
+title,16,Product manager,34,8.67
+employment_type,3,full_time,265,67.6
+work_pattern,3,hybrid,156,39.8
+name,20,"Bogan, Russel and Fay",90,22.96
+size_band,4,201-1000,144,36.73
+hq_city,10,Boston,109,27.81
+first_name,156,Ceasar,21,5.36
+last_name,135,West,21,5.36
+email,160,ceasar_west48@example.org,21,5.36
+city,22,New York,87,22.19

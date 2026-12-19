@@ -1,0 +1,6 @@
+,years_experience,salary_mid,salary_range,days_posted_to_applied,furthest_stage_rank
+years_experience,1.0,0.022,0.052,0.072,0.008
+salary_mid,0.022,1.0,0.229,-0.072,-0.013
+salary_range,0.052,0.229,1.0,-0.026,0.048
+days_posted_to_applied,0.072,-0.072,-0.026,1.0,0.031
+furthest_stage_rank,0.008,-0.013,0.048,0.031,1.0

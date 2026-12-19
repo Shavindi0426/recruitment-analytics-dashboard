@@ -1,0 +1,7 @@
+table,rows,cols,null_cells,null_pct,dup_full_rows
+applicants_clean,200,7,0,0.0,0
+application_stages_clean,493,7,816,23.65,0
+applications_analysis_master,392,24,0,0.0,0
+applications_clean,392,5,0,0.0,0
+companies_clean,25,4,0,0.0,0
+jobs_clean,70,8,0,0.0,0
