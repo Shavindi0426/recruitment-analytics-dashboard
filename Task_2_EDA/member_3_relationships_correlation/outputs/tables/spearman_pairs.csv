@@ -1,0 +1,11 @@
+var_1,var_2,spearman_r,p_value,n
+years_experience,salary_mid,0.022,0.6638,392
+years_experience,salary_range,0.052,0.3044,392
+years_experience,days_posted_to_applied,0.072,0.1557,392
+years_experience,furthest_stage_rank,0.008,0.8733,392
+salary_mid,salary_range,0.229,0.0,392
+salary_mid,days_posted_to_applied,-0.072,0.1566,392
+salary_mid,furthest_stage_rank,-0.013,0.7943,392
+salary_range,days_posted_to_applied,-0.026,0.6088,392
+salary_range,furthest_stage_rank,0.048,0.3424,392
+days_posted_to_applied,furthest_stage_rank,0.031,0.5434,392
