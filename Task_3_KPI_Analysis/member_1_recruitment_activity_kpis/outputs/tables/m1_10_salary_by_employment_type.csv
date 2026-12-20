@@ -1,0 +1,4 @@
+employment_type,job_postings,avg_salary_min,avg_salary_max,avg_salary_midpoint,median_salary_midpoint,lowest_advertised_salary_min,highest_advertised_salary_max,avg_range_width
+full_time,47.0,69976.0,99874.0,84925.0,83629.0,32026.0,171751.0,29898.0
+contract,12.0,69908.0,90383.0,80146.0,72090.0,32000.0,165926.0,20475.0
+part_time,11.0,61588.0,96215.0,78902.0,76178.0,32112.0,172683.0,34627.0

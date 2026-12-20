@@ -1,0 +1,4 @@
+employment_type,applications,unique_applicants,jobs_with_applications,job_postings,pct_of_applications,pct_of_job_postings,avg_applications_per_job
+full_time,265,135,47,47,67.6,67.14,5.64
+part_time,74,53,11,11,18.88,15.71,6.73
+contract,53,44,12,12,13.52,17.14,4.42

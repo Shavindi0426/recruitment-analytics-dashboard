@@ -1,0 +1,4 @@
+work_pattern,job_postings,avg_salary_min,avg_salary_max,avg_salary_midpoint,median_salary_midpoint,lowest_advertised_salary_min,highest_advertised_salary_max,avg_range_width
+onsite,19.0,72097.0,109253.0,90675.0,87570.0,32723.0,172683.0,37155.0
+remote,23.0,72928.0,101210.0,87069.0,87714.0,32026.0,171751.0,28283.0
+hybrid,28.0,62788.0,86908.0,74848.0,64208.0,32000.0,165926.0,24119.0

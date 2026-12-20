@@ -1,0 +1,7 @@
+extreme,job_id,title,company_name,employment_type,work_pattern,salary_min,salary_max
+Lowest salary_min,27,Recruiter,Glover and Sons,contract,hybrid,32000,38110
+Highest salary_max,55,Support specialist,Walter Inc,part_time,onsite,109410,172683
+Highest salary_min,40,Recruiter,Kling Inc,contract,hybrid,132614,165926
+Lowest salary_max,27,Recruiter,Glover and Sons,contract,hybrid,32000,38110
+Widest range,26,Operations analyst,Walter Inc,part_time,onsite,33297,162622
+Narrowest range,61,Frontend engineer,"Bogan, Russel and Fay",full_time,remote,95102,95104

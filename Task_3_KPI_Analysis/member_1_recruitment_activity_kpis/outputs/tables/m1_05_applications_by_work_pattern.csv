@@ -1,0 +1,4 @@
+work_pattern,applications,unique_applicants,jobs_with_applications,job_postings,pct_of_applications,pct_of_job_postings,avg_applications_per_job
+hybrid,156,101,28,28,39.8,40.0,5.57
+remote,130,89,23,23,33.16,32.86,5.65
+onsite,106,73,19,19,27.04,27.14,5.58
