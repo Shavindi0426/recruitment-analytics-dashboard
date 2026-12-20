@@ -1,0 +1,17 @@
+kpi,value,formula
+Total applications,392,COUNT(application_id)
+Unique applicants (who applied),160,DISTINCT COUNT(applicant_id) in applications
+Registered applicants (applicants table),200,COUNT(applicants.id)
+Applicants with no application,40,Registered - unique applicants
+Applications per applicant (avg),2.45,Total applications / unique applicants
+Repeat applications to same job (extra rows),18,"Rows duplicating an existing (job_id, applicant_id) pair"
+Total job postings,70,COUNT(job_id)
+Companies with postings,20,DISTINCT COUNT(company_id) in jobs
+Registered companies,25,COUNT(companies.id)
+Applications per job posting (avg),5.6,Total applications / job postings
+Jobs with at least one application,70,DISTINCT COUNT(job_id) in applications
+Distinct job titles,16,DISTINCT COUNT(title)
+First application date,2025-02-05,MIN(applied_at)
+Last application date,2025-06-27,MAX(applied_at)
+First posting date,2025-02-03,MIN(posted_on)
+Last posting date,2025-05-29,MAX(posted_on)

@@ -1,0 +1,6 @@
+check,count
+Applications dated before their job's posting date,0
+Jobs with salary_min > salary_max,0
+Applications with no matching job,0
+"Repeat (job_id, applicant_id) application rows",18
+Registered companies with no job posting,5

@@ -1,0 +1,5 @@
+size_band,registered_companies,job_postings,posting_companies,applications,pct_of_job_postings,pct_of_applications,avg_postings_per_posting_company,avg_applications_per_job
+1-10,2,5,1,36,7.14,9.18,5.0,7.2
+11-50,8,20,8,133,28.57,33.93,2.5,6.65
+51-200,10,14,7,79,20.0,20.15,2.0,5.64
+201-1000,5,31,4,144,44.29,36.73,7.75,4.65

@@ -1,0 +1,2 @@
+group,job_postings,avg_salary_min,avg_salary_max,avg_salary_midpoint,median_salary_midpoint,lowest_advertised_salary_min,highest_advertised_salary_max,avg_range_width
+All postings,70.0,68647.0,97672.0,83159.0,78210.0,32000.0,172683.0,29026.0

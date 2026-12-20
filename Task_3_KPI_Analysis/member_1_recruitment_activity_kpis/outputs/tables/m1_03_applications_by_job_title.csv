@@ -1,0 +1,17 @@
+title,applications,unique_applicants,jobs_with_applications,job_postings,pct_of_applications,pct_of_job_postings,avg_applications_per_job
+Product manager,34,29,5,5,8.67,7.14,6.8
+Marketing coordinator,32,25,3,3,8.16,4.29,10.67
+Operations analyst,32,29,6,6,8.16,8.57,5.33
+DevOps engineer,32,26,6,6,8.16,8.57,5.33
+Recruiter,31,29,6,6,7.91,8.57,5.17
+Frontend engineer,30,25,4,4,7.65,5.71,7.5
+Office manager,28,23,5,5,7.14,7.14,5.6
+Backend engineer,28,25,4,4,7.14,5.71,7.0
+Product designer,27,25,4,4,6.89,5.71,6.75
+Technical writer,24,20,4,4,6.12,5.71,6.0
+Sales development rep,20,18,8,8,5.1,11.43,2.5
+Accountant,19,18,3,3,4.85,4.29,6.33
+Data analyst,17,16,4,4,4.34,5.71,4.25
+Support specialist,15,14,2,2,3.83,2.86,7.5
+Customer success manager,13,13,3,3,3.32,4.29,4.33
+Financial controller,10,10,3,3,2.55,4.29,3.33

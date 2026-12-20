@@ -1,0 +1,10 @@
+check,result
+Rows after joins equal application rows,True
+No missing source,True
+No missing applicant city / experience,True
+Source counts sum to total applications,True
+Source contribution sums to ~100%,True
+City applicant counts sum to unique applicants,True
+Experience bands sum to unique applicants,True
+Monthly counts sum to total applications,True
+Applications dated before posting,0
