@@ -1,0 +1,23 @@
+city,unique_applicants,applications,applicant_share_pct,application_share_pct,applications_per_applicant
+New York,32,87,20.0,22.2,2.72
+Chicago,15,38,9.4,9.7,2.53
+Seattle,11,12,6.9,3.1,1.09
+Los Angeles,11,24,6.9,6.1,2.18
+Houston,10,21,6.2,5.4,2.1
+Atlanta,9,20,5.6,5.1,2.22
+Philadelphia,8,17,5.0,4.3,2.12
+Dallas,8,13,5.0,3.3,1.62
+Boston,8,21,5.0,5.4,2.62
+Denver,6,18,3.8,4.6,3.0
+Miami,6,13,3.8,3.3,2.17
+Charlotte,5,9,3.1,2.3,1.8
+San Francisco,5,11,3.1,2.8,2.2
+Minneapolis,5,29,3.1,7.4,5.8
+San Diego,4,8,2.5,2.0,2.0
+Portland,3,7,1.9,1.8,2.33
+Austin,3,7,1.9,1.8,2.33
+Detroit,3,7,1.9,1.8,2.33
+Phoenix,3,5,1.9,1.3,1.67
+Salt Lake City,2,10,1.2,2.6,5.0
+Nashville,2,5,1.2,1.3,2.5
+San Antonio,1,10,0.6,2.6,10.0

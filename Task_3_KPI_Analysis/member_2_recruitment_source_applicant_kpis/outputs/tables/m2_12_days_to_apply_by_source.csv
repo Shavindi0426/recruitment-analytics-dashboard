@@ -1,0 +1,5 @@
+source,applications,avg_days,median_days,min_days,max_days
+job_board,240,16.8,16.0,0,34
+company_site,70,18.7,21.0,0,34
+referral,55,17.8,20.0,0,34
+recruiter,27,16.5,18.0,0,32
